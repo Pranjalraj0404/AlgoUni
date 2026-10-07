@@ -1,0 +1,30 @@
+# Environment variables and secrets
+.env
+*.env
+
+# Python / Virtual Environment
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django / Database
+db.sqlite3
+db.sqlite3-journal
+logs/
+*.log
+
+# Media / Uploaded test cases
+media/
+staticfiles/
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Admin creation script with local setup
+create_admin.py
