@@ -69,7 +69,6 @@ d:\Algouni\
 │   │   └── views.py              # Problem fetching & migration controllers
 │   ├── contents/                 # Topic & Content Management
 │   ├── users/                    # Custom User Model & Auth
-│   ├── .env                      # Environment Variables (Secrets)
 │   ├── .env.example              # Template Environment File
 │   ├── create_admin.py           # Superuser creation automation script
 │   └── manage.py                 # Django CLI Tool
