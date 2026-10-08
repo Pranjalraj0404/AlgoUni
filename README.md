@@ -32,7 +32,6 @@ PolygonMigration acts as a bridge between the Polygon problem creation platform 
 ## Key Features
 
 - **Polygon API Integration:** Automated fetching of problem statements, constraints, input/output formats, sample cases, checkers, and reference solutions using signed Polygon API keys.
-- **Custom User Model & RBAC:** Role-based access control requiring staff authentication (`admin@algouni.com`) for executing migrations.
 - **Rich HTML Rendering:** Native rendering of mathematical legend blocks, HTML problem statements, and testcase previews.
 - **Flexible Metadata & Tagging:** Dynamic tagging system allowing staff to assign difficulty levels (`Easy`, `Medium`, `Hard`) and multiple search tags.
 - **Decoupled Storage Interface (`problems/storage.py`):** Abstracted storage layer supporting:
